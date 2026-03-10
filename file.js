@@ -3,3 +3,8 @@ let todo = [
     name: "todoTask",
   },
 ];
+let i = 0;
+do {
+  console.log(todo[i].name);
+  i++;
+} while (i < todo.length && todo[i] !== undefined && todo[i].name !== undefined);
