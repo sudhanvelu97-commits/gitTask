@@ -17,4 +17,13 @@ class TodoApp {
     this.id = 0;
   }
 
-  
+  addTodo(task) {
+    this.todos.push({
+      id: this.id++,
+      task: task,
+      completed: false,
+      createdAt: new Date()
+    });
+    console.log(`✓ Added: "${task}"`);
+  }
+}
