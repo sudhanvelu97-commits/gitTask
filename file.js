@@ -8,3 +8,13 @@ do {
   console.log(todo[i].name);
   i++;
 } while (i < todo.length && todo[i] !== undefined && todo[i].name !== undefined);
+
+
+
+class TodoApp {
+  constructor() {
+    this.todos = [];
+    this.id = 0;
+  }
+
+  
